@@ -1,4 +1,4 @@
-# Ordo for Retail
+# Ordo Neckband for Retail
 
 Marketing site for Ordo retail smart neckbands and the Ordo ESL. Plain HTML, CSS and JavaScript, no build step.
 

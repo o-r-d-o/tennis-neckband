@@ -617,7 +617,7 @@ if (footerForm) footerForm.addEventListener("submit", function (e) {
       "Content-Type": "application/json",
       "Prefer": "return=minimal"
     },
-    body: JSON.stringify({ email: email.value.trim(), source: "retail.heyordo.com footer" })
+    body: JSON.stringify({ email: email.value.trim(), source: "neckband site footer" })
   })
     .then(function (r) {
       // 201 = saved, 409 = this email already signed up (still a success for the visitor)
